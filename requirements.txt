@@ -1,3 +1,4 @@
+streamlit>=1.35
 qiskit>=1.0
 qiskit-aer>=0.14
 numpy>=1.24
